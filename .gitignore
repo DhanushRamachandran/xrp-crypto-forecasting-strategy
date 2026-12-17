@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.env
+
+# Generated outputs
+outputs/
+eda_plots/
+
+# Large raw data (regenerate with the fetch cells in the notebook)
+data/xrp_15m_bitstamp_2017_2018.csv
+*.zip
+*.h5
+*.keras
+*.pkl
+
+# OS / editor
+.DS_Store
+Thumbs.db
+~$*
+.vscode/
+.idea/
